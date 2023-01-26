@@ -7,6 +7,9 @@
 <!--
  /* Font Definitions */
  @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
 	{font-family:"Cambria Math";
 	panose-1:2 4 5 3 5 4 6 3 2 4;}
 @font-face
@@ -18,19 +21,19 @@
  /* Style Definitions */
  p.MsoNormal, li.MsoNormal, div.MsoNormal
 	{margin-top:0in;
-	margin-right:0.5in;
+	margin-right:.5in;
 	margin-bottom:8.0pt;
-	margin-left:0.5in;
-	line-height:106%;
+	margin-left:.5in;
+	line-height:105%;
 	font-size:11.0pt;
 	font-family:"Calibri",sans-serif;}
 h1
 	{mso-style-link:"Heading 1 Char";
 	margin-top:12.0pt;
-	margin-right:0.5in;
+	margin-right:.5in;
 	margin-bottom:0in;
-	margin-left:0.5in;
-	line-height:106%;
+	margin-left:.5in;
+	line-height:105%;
 	page-break-after:avoid;
 	font-size:16.0pt;
 	font-family:"Calibri Light",sans-serif;
@@ -39,24 +42,36 @@ h1
 h2
 	{mso-style-link:"Heading 2 Char";
 	margin-top:2.0pt;
-	margin-right:0.5in;
+	margin-right:.5in;
 	margin-bottom:0in;
-	margin-left:0.5in;
-	line-height:106%;
+	margin-left:.5in;
+	line-height:105%;
 	page-break-after:avoid;
 	font-size:13.0pt;
 	font-family:"Calibri Light",sans-serif;
 	color:#2F5496;
+	font-weight:normal;}
+h3
+	{mso-style-link:"Heading 3 Char";
+	margin-top:2.0pt;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	line-height:105%;
+	page-break-after:avoid;
+	font-size:12.0pt;
+	font-family:"Calibri Light",sans-serif;
+	color:#1F3763;
 	font-weight:normal;}
 a:link, span.MsoHyperlink
 	{color:#0563C1;
 	text-decoration:underline;}
 p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
 	{margin-top:0in;
-	margin-right:0.5in;
+	margin-right:.5in;
 	margin-bottom:8.0pt;
 	margin-left:1.0in;
-	line-height:106%;
+	line-height:105%;
 	font-size:11.0pt;
 	font-family:"Calibri",sans-serif;}
 span.Heading1Char
@@ -69,17 +84,28 @@ span.Heading2Char
 	mso-style-link:"Heading 2";
 	font-family:"Calibri Light",sans-serif;
 	color:#2F5496;}
+span.Heading3Char
+	{mso-style-name:"Heading 3 Char";
+	mso-style-link:"Heading 3";
+	font-family:"Calibri Light",sans-serif;
+	color:#1F3763;}
 .MsoChpDefault
 	{font-size:10.0pt;
 	font-family:"Calibri",sans-serif;}
 .MsoPapDefault
 	{margin-bottom:8.0pt;
-	line-height:106%;}
-@page WordSection1
+	line-height:105%;}
+ /* Page Definitions */
+ @page WordSection1
 	{size:8.5in 11.0in;
 	margin:1.0in 1.0in 1.0in 1.0in;}
 div.WordSection1
 	{page:WordSection1;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
 -->
 </style>
 
@@ -90,6 +116,8 @@ div.WordSection1
 <div class=WordSection1>
 
 <h1>Dave’s Next Startup</h1>
+
+<p class=MsoNormal>Everything here is confidential!!!</p>
 
 <h2>David Thielen</h2>
 
@@ -104,8 +132,8 @@ href="https://www.windwardstudios.com/">Windward Studios</a>, a Microsoft Gold
 ISV partner that I grew to almost 50 employees. I sold Windward to PDFTron
 about 2 years ago and it continues to grow.</p>
 
-<p class=MsoNormal>I am now working on my next startup. As with Windward, the
-initial effort is primarily me.</p>
+<p class=MsoNormal>I am now working on my next startup. It is a couple of us
+(led by me) creating the initial product.</p>
 
 <h2>The Product</h2>
 
@@ -114,26 +142,90 @@ volunteers for progressive political organizations. While there are numerous
 web applications out there that do this, there are none focused on effectively
 managing the efforts of volunteers. This will fill that niche.</p>
 
-<h2>The Team</h2>
+<h3>Value Proposition</h3>
 
-<p class=MsoNormal>There are several people working with me on this. The key
-members are:</p>
+<p class=MsoNormal>At present most political organizations, when someone
+volunteers, basically have no way to properly utilize them. Often they are
+added to an email list and then forgotten. </p>
+
+<p class=MsoNormal>Our application will present them with the volunteer
+opportunities they are most interested in, deliver reminders of upcoming events
+they have volunteered for, and provide them means of delivering feedback on the
+events they attend.</p>
+
+<p class=MsoNormal>In addition, we’ll gamify the experience where they can ear
+titles and badges for their efforts. All of this interactivity and rewards has
+been shown to significantly increase the efforts and motivation of volunteers.</p>
+
+<p class=MsoNormal>Finally, at present when an orginazation needs a volunteer
+with a specific skill, they are left broadcasting an email to all volunteers
+with the need. And most volunteers, being inunuated with email blasts, ignore
+the query. We’ll be using several approaches, including asking them for their
+LinkedIn profile, so we can intelligently find the 1 or 2 volunteers with the
+needed skills.</p>
+
+<h3>Machine Learning</h3>
+
+<p class=MsoNormal>Initial use of ML will be using the Azure ML service that
+provides intent of writing. We’ll use this to judge which volunteers are
+worrisome (like lots of negative posts to Twitter) and flag those volunteers to
+an admin.</p>
+
+<p class=MsoNormal>As we build up a user base and collect data from the
+volunteer events, we hope to use that data to train our own models to predict
+the effort &amp; effectiveness of each volunteer when they sign up. From this
+we hope to identify, at signup, which volunteers an orginaztion admin should
+reach out to immediately to teach them leadership skills. All of this is similar
+to what HR departments are presently working on both to identify the best
+applicants, and then to identify the most promising employees.</p>
+
+<p class=MsoNormal>We will also investigate using ChatGPT to help us word the
+content that is blasted out to the volunteers. Our hope is we can get this
+tuned properly so in a fully automated manner every blast that goes out is
+slightly different for each volunteer, tuned to their interests and skills.</p>
+
+<h3>Design Documents</h3>
+
+<p class=MsoNormal>These are in process and will be updated as we go. To repeat,
+by definition these are incomplete. <b>All of these are confidential!</b></p>
 
 <p class=MsoListParagraph style='text-indent:-.25in'><span style='font-family:
-Symbol'>·</span><span style='font-size:7.0pt;line-height:106%;font-family:"Times New Roman",serif'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><a href="Volunteer%20Management%20App.pdf">Design Document</a></p>
+
+<p class=MsoListParagraph style='text-indent:-.25in'><span style='font-family:
+Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><a href="App%20Architecture.pdf">Architecture</a></p>
+
+<p class=MsoListParagraph style='text-indent:-.25in'><span style='font-family:
+Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><a href="Use%20Cases.pdf">Use Cases</a></p>
+
+<p class=MsoListParagraph style='text-indent:-.25in'><span style='font-family:
+Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><a
+href="https://www.figma.com/file/WwECa1meXm6etyrJAT6SXH/ASDC-Application?node-id=0%3A1&amp;t=ESm1wDDiU2iShMRy-1">Wireframes</a></p>
+
+<h2>The Team</h2>
+
+<p class=MsoNormal>There are several people working on this. The key members
+are:</p>
+
+<p class=MsoListParagraph style='text-indent:-.25in'><span style='font-family:
+Symbol'>·</span><span style='font-size:7.0pt;line-height:105%;font-family:"Times New Roman",serif'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span>Domain Expert – Defining what is needed and providing feedback on my
 design.</p>
 
 <p class=MsoListParagraph style='text-indent:-.25in'><span style='font-family:
-Symbol'>·</span><span style='font-size:7.0pt;line-height:106%;font-family:"Times New Roman",serif'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Symbol'>·</span><span style='font-size:7.0pt;line-height:105%;font-family:"Times New Roman",serif'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span>Web Artist – Making the web pages beautiful and easy to use.</p>
 
 <p class=MsoListParagraph style='text-indent:-.25in'><span style='font-family:
-Symbol'>·</span><span style='font-size:7.0pt;line-height:106%;font-family:"Times New Roman",serif'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Symbol'>·</span><span style='font-size:7.0pt;line-height:105%;font-family:"Times New Roman",serif'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span>QA – A team in Ukraine I used at Windward too.</p>
 
 <p class=MsoListParagraph style='text-indent:-.25in'><span style='font-family:
-Symbol'>·</span><span style='font-size:7.0pt;line-height:106%;font-family:"Times New Roman",serif'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Symbol'>·</span><span style='font-size:7.0pt;line-height:105%;font-family:"Times New Roman",serif'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span>Progressive Orgs – Individuals at several organizations providing
 feedback as the app is developed.</p>
 
@@ -141,7 +233,8 @@ feedback as the app is developed.</p>
 
 <p class=MsoNormal>The program will be an ASP.NET Core 6 application using
 Blazor. The repository will be SQL Database. All of this running on several
-Azure datacenters accessed via TrafficManager to provide failover.</p>
+Azure datacenters accessed via TrafficManager to provide load balancing, scale
+out, &amp; failover.</p>
 
 <p class=MsoNormal>The system will use several Azure ML services, primarily
 around gauging intent of entered text at first. The initial program will use
@@ -160,8 +253,9 @@ to spend several more thousand shutting down the company.</p>
 <p class=MsoNormal>So… this time I’m not going to create the legal entity of a
 company until we have a product out of beta, ready to go live, and we have
 organizations willing to pay for it. Until then I’m just running everything
-under me personally – so David Thielen &amp; thielen.com. (Presently we’re the stereotypical
-individual on a computer in their basement startup.)</p>
+under me personally – so David Thielen &amp; thielen.com. (Presently we’re the
+stereotypical couple of founders on their computers in their basements
+startup.)</p>
 
 <h2>Contact Info</h2>
 
